@@ -24,43 +24,43 @@
       <variant group_title="Size">
         <title>5 x 8</title>
         <quantity>99</quantity>
-        <barcode></barcode>
+        <barcode>7341147030394</barcode>
         <price>0.00</price>
       </variant>
       <variant group_title="Size">
         <title>10 x 16</title>
         <quantity>99</quantity>
-        <barcode></barcode>
+        <barcode>7341147030400</barcode>
         <price>7.00</price>
       </variant>
       <variant group_title="Size">
         <title>15 x 24</title>
         <quantity>99</quantity>
-        <barcode></barcode>
+        <barcode>7341147030417</barcode>
         <price>13.00</price>
       </variant>
       <variant group_title="Size">
         <title>19 x 31</title>
         <quantity>99</quantity>
-        <barcode></barcode>
+        <barcode>7341147030424</barcode>
         <price>26.00</price>
       </variant>
       <variant group_title="Size">
         <title>24 x 39</title>
         <quantity>99</quantity>
-        <barcode></barcode>
+        <barcode>7341147030431</barcode>
         <price>34.00</price>
       </variant>
       <variant group_title="Size">
         <title>29 x 47</title>
         <quantity>99</quantity>
-        <barcode></barcode>
+        <barcode>7341147030448</barcode>
         <price>43.00</price>
       </variant>
       <variant group_title="Size">
         <title>34 x 55</title>
         <quantity>99</quantity>
-        <barcode></barcode>
+        <barcode>7341147030455</barcode>
         <price>83.00</price>
       </variant>
     </variants>
